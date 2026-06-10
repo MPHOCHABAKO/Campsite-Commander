@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="200dp"
+    android:viewportWidth="400"
+    android:viewportHeight="200">
+
+    <!-- Background Sky/Fade -->
+    <path
+        android:pathData="M0,0h400v200h-400z"
+        android:fillColor="#1A1D1A" />
+
+    <!-- Distant Mountains -->
+    <path
+        android:pathData="M-50,200 L100,80 L250,200 Z"
+        android:fillColor="#1F241F" />
+    <path
+        android:pathData="M150,200 L300,60 L450,200 Z"
+        android:fillColor="#1B201B" />
+
+    <!-- Closer Mountains -->
+    <path
+        android:pathData="M-20,200 L150,110 L320,200 Z"
+        android:fillColor="#242924" />
+    <path
+        android:pathData="M200,200 L350,130 L500,200 Z"
+        android:fillColor="#222722" />
+
+    <!-- Highlights/Snow on peaks -->
+    <path
+        android:pathData="M100,80 L115,92 L85,92 Z"
+        android:fillColor="#2E352E" />
+    <path
+        android:pathData="M300,60 L320,78 L280,78 Z"
+        android:fillColor="#2E352E" />
+</vector>

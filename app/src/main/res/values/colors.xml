@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Splash Logo Colors -->
+    <color name="logo_ring_lime">#8BC34A</color>
+    <color name="logo_tree_dark">#1B5E20</color>
+    <color name="logo_tree_medium">#2E7D32</color>
+    <color name="logo_tree_light">#388E3C</color>
+    <color name="logo_tree_trunk">#6D4C41</color>
+
+    <!-- App Theme Colors -->
+    <color name="bg_dark">#0F110E</color>
+    <color name="bg_card">#1A1D1A</color>
+    <color name="bg_header_detail">#222622</color>
+    <color name="green_light">#A5D6A7</color>
+    <color name="green_btn">#2E7D32</color>
+    <color name="green_accent">#81C784</color>
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#9E9E9E</color>
+</resources>

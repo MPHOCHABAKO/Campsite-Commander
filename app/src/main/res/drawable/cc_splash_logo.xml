@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <group android:name="ring_group">
+        <!-- Lime green circle ring (broken by tree) -->
+        <!-- Left arc segment -->
+        <path
+            android:name="ring_left"
+            android:fillColor="@color/logo_ring_lime"
+            android:pathData="M100,10 A90,90 0 0,0 10,100 A90,90 0 0,0 100,190 A90,90 0 0,0 178,148 L160,140 A72,72 0 0,1 28,118 A72,72 0 0,1 28,82 L10,74 A90,90 0 0,0 100,10 Z" />
+        <!-- Right arc segment -->
+        <path
+            android:name="ring_right"
+            android:fillColor="@color/logo_ring_lime"
+            android:pathData="M190,100 A90,90 0 0,0 122,12 L114,30 A72,72 0 0,1 172,100 A72,72 0 0,1 114,170 L122,188 A90,90 0 0,0 190,100 Z" />
+    </group>
+
+    <group android:name="tree_group">
+        <!-- Pine tree - dark green, 3-tier triangles -->
+        <!-- Top tier -->
+        <path
+            android:name="tree_top"
+            android:fillColor="@color/logo_tree_dark"
+            android:pathData="M100,18 L120,70 L80,70 Z" />
+        <!-- Middle tier -->
+        <path
+            android:name="tree_middle"
+            android:fillColor="@color/logo_tree_medium"
+            android:pathData="M100,45 L130,100 L70,100 Z" />
+        <!-- Bottom tier -->
+        <path
+            android:name="tree_bottom"
+            android:fillColor="@color/logo_tree_light"
+            android:pathData="M100,72 L140,135 L60,135 Z" />
+        <!-- Tree trunk -->
+        <path
+            android:name="tree_trunk"
+            android:fillColor="@color/logo_tree_trunk"
+            android:pathData="M91,135 L109,135 L109,158 L91,158 Z" />
+    </group>
+</vector>
